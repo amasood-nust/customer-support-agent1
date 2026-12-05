@@ -1,0 +1,67 @@
+[
+    {
+        "chunk_id": 0,
+        "text": "# ShopEase — Company Knowledge Base (TEST DATA)\n\n> ShopEase is a fictional ecommerce company created only for AI-agent testing. All policies, people, orders, and contact details are synthetic.\n\n## Company profile\n- Company: ShopEase\n- Business: Online retailer selling electronics, home and kitchen products, fashion, and accessories.\n- Support hours: Monday–Saturday, 9:00 AM–6:00 PM Pakistan Standard Time (PKT).\n- Test email: support@shopease.example\n- Test phone: +92-300-000-0000 (not a real sup",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 1,
+        "text": "rd Time (PKT).\n- Test email: support@shopease.example\n- Test phone: +92-300-000-0000 (not a real support number).\n\n## Shipping and delivery\n- Standard delivery: 3–5 business days after dispatch.\n- Express delivery: 1–2 business days after dispatch, where available.\n- Delivery charges: PKR 200 standard; PKR 400 express.\n- Orders above PKR 5,000 qualify for free standard delivery.\n- Tracking is available after the parcel is handed to the courier.\n- \"Shipped\" means the parcel has left the warehouse",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 2,
+        "text": "lable after the parcel is handed to the courier.\n- \"Shipped\" means the parcel has left the warehouse, not that it has been delivered.\n- If tracking has not updated for 48 hours, allow one more business day, then escalate to the delivery team if still unchanged.\n- If marked \"Delivered\" but not received, ask the customer to check with household members/reception and confirm the address. Escalate to the courier team if still missing.\n\n## Cancellation and order changes\n- Cancellation may be requeste",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 3,
+        "text": "the courier team if still missing.\n\n## Cancellation and order changes\n- Cancellation may be requested while status is Pending or Processing.\n- Shipped, Out for Delivery, and Delivered orders cannot normally be cancelled.\n- Address changes are possible only before dispatch and require warehouse confirmation.\n- Never promise a cancellation or address change until the order system confirms it.\n\n## Returns and exchanges\n- Return window: 7 calendar days from delivery.\n- Items must be unused, in origi",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 4,
+        "text": "turns and exchanges\n- Return window: 7 calendar days from delivery.\n- Items must be unused, in original packaging, and include accessories, manuals, and proof of purchase.\n- Damaged, defective, or incorrect items must be reported within 48 hours of delivery with clear photos.\n- Non-returnable: downloadable products, personal-care items with a broken hygiene seal, and products marked Final Sale.\n- Exchanges depend on stock availability.\n- Do not approve returns yourself. Collect the reason/eviden",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 5,
+        "text": "Exchanges depend on stock availability.\n- Do not approve returns yourself. Collect the reason/evidence and escalate for review.\n- For damaged or incorrect items, do not ask the customer to pay return shipping; escalate for a prepaid label or pickup.\n\n## Refunds and payments\n- Refunds are initiated after the returned item is received and passes inspection, unless support confirms another resolution for a verified issue.\n- After approval, refunds typically take 5–10 business days to appear.\n- COD",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 6,
+        "text": "for a verified issue.\n- After approval, refunds typically take 5–10 business days to appear.\n- COD refunds use a bank transfer or another method confirmed by the customer and finance team.\n- Accepted payment methods: Cash on Delivery, debit/credit card, and bank transfer.\n- If payment is deducted but no order is confirmed, request the transaction reference (never card credentials) and escalate to Payments.\n- Never request a full card number, CVV, password, or OTP.\n- Never say a refund has been",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 7,
+        "text": "Payments.\n- Never request a full card number, CVV, password, or OTP.\n- Never say a refund has been processed unless the order/payment record confirms it.\n\n## Product and warranty support\n- Use the product listing or order record for specifications and warranty duration; do not guess.\n- For manufacturer-warranty issues, direct customers to an authorized service centre or help arrange the warranty process.\n- Warranty does not automatically make an item returnable outside the return window.\n- Give",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 8,
+        "text": "process.\n- Warranty does not automatically make an item returnable outside the return window.\n- Give only safe, basic troubleshooting steps. Never advise opening electrical devices or attempting hazardous repairs.\n\n## Privacy and security\n- Before disclosing order-specific information, verify the order number and at least one matching detail (registered email or phone).\n- Mask email addresses and phone numbers when repeating them.\n- Never disclose another customer's order, address, or contact de",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 9,
+        "text": "phone numbers when repeating them.\n- Never disclose another customer's order, address, or contact details.\n- Never ask for passwords, OTPs, full card numbers, or CVV.\n- If identity cannot be verified, provide general policy information only and escalate as appropriate.\n\n## Escalation\nEscalate missing or significantly delayed parcels, delivered-but-not-received claims, payment/order mismatches, suspected fraud, refund exceptions, safety incidents, and supervisor requests. Include the order number",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 10,
+        "text": "pected fraud, refund exceptions, safety incidents, and supervisor requests. Include the order number, issue, actions taken, and requested resolution. Do not promise an outcome.\n\n## AI support-agent rules\n1. Be polite, calm, concise, and empathetic.\n2. Ask for the order number when needed.\n3. Verify identity before sharing order-specific details.\n4. Use `order_details.csv` as the source of truth for order status, tracking, payment, and amounts.\n5. Use this file as the source of truth for general",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 11,
+        "text": "r order status, tracking, payment, and amounts.\n5. Use this file as the source of truth for general company policies.\n6. If data is missing or conflicting, say so and escalate; never invent details.\n7. Distinguish estimated delivery dates from guaranteed dates.\n8. Do not reveal internal notes or another customer's information.\n\n## Useful test scenarios\n- SE-1002: shipped order / tracking query.\n- SE-1003: processing order / cancellation eligibility.\n- SE-1005: damaged item reported after deliver",
+        "source": "company_knowledge.md"
+    },
+    {
+        "chunk_id": 12,
+        "text": "SE-1003: processing order / cancellation eligibility.\n- SE-1005: damaged item reported after delivery.\n- SE-1006: out-for-delivery COD order.\n- SE-1007: cancelled order / payment reversal.\n- SE-1008: return request outside the return window.\n- SE-1010: delayed tracking.\n- SE-1011: refund initiated.\n- SE-1012: payment deducted but order confirmation pending.",
+        "source": "company_knowledge.md"
+    }
+]
